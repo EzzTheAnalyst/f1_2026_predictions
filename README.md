@@ -35,6 +35,7 @@ PS.: Over the season, I'll be adding additional features to improve our model as
 | Brazil   | 1.RUS/2.ANT/3.NOR        | 1.NOR/2.VER/3.HAD  | 1/3 correct - 3 wrong position |
 | Las Vegas   | 1.ANT/2.VER/3.RUS        | 1.VER/2.NOR/3.PIA  | 1/3 correct - 3 wrong position |
 | Qatar   | 1.ANT/2.NOR/3.RUS        | 1.ANT/2.RUS/3.PIA  | 2/3 correct - 2 wrong position |
+| Abu Dhabi   | 1.VER/2.NOR/3.LEC        | 1.#/2.#/3.#  | # |
 
 
 ## 📊 Data Sources
